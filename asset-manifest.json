@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/ats-resume-analyzer/static/css/main.88b1bd15.css",
+    "main.js": "/ats-resume-analyzer/static/js/main.0291b45d.js",
+    "static/js/977.11816fe8.chunk.js": "/ats-resume-analyzer/static/js/977.11816fe8.chunk.js",
+    "static/js/455.5361e29c.chunk.js": "/ats-resume-analyzer/static/js/455.5361e29c.chunk.js",
+    "index.html": "/ats-resume-analyzer/index.html",
+    "main.88b1bd15.css.map": "/ats-resume-analyzer/static/css/main.88b1bd15.css.map",
+    "main.0291b45d.js.map": "/ats-resume-analyzer/static/js/main.0291b45d.js.map",
+    "977.11816fe8.chunk.js.map": "/ats-resume-analyzer/static/js/977.11816fe8.chunk.js.map",
+    "455.5361e29c.chunk.js.map": "/ats-resume-analyzer/static/js/455.5361e29c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.88b1bd15.css",
+    "static/js/main.0291b45d.js"
+  ]
+}
